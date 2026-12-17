@@ -1,5 +1,13 @@
 # Camera-RADAR 3D Detection and Tracking (CR3DT)
 
+> **What:** Camera plus radar 3D object detection for autonomous driving (CR3DT), built on MMDetection3D with the 300 GB nuScenes dataset. Team project.
+>
+> **Result:** Reproduced the published baseline metrics (35.1% mAP, 45.6% NDS, about 11 FPS) with the authors' pretrained model. Added two PyTorch fusion modules (Gated Fusion and a Learnable Radar Adapter); both run end to end in training, and results against the baseline are not in yet.
+>
+> **Engineering:** Fit the stack on a 24 GB RTX 4090 using mixed-precision training and tuned data loading.
+>
+> **Read:** `cr3dt_model.py` for the fusion code, `CR3DT_Project_Report.pdf` for the full analysis.
+
 ## Abstract & Overview
 This repository contains the full codebase, architectural implementation, and findings for an enhanced **Camera-RADAR 3D Detection and Tracking (CR3DT)** framework. 
 
